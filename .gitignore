@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE / editor
+.vscode/
+.idea/
+
+# WorkBuddy metadata
+.workbuddy/
+
+# OS / temporary
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
